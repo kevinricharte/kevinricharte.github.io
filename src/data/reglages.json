@@ -61,12 +61,12 @@
     {
       "image": "/media/marques/la-poste.svg",
       "nom": "Groupe La Poste",
-      "taille": 120
+      "taille": 210
     },
     {
       "image": "/media/marques/cordon-bleu.svg",
       "nom": "Le Cordon Bleu",
-      "taille": 300
+      "taille": 360
     },
     {
       "image": "/media/marques/nike.svg",
@@ -86,7 +86,7 @@
     {
       "image": "/media/jellysmack-logo-vector.svg",
       "nom": "Jellysmack",
-      "taille": 310
+      "taille": 380
     }
   ],
   "seo": {
