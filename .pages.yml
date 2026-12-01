@@ -201,43 +201,23 @@ content:
           (le titre en gras + la description dessous). Laisse un champ vide pour garder le texte par défaut.
         type: object
         fields:
-          - name: accueil
-            label: Accueil
-            type: object
-            fields:
-              - { name: titre, label: 'Titre (FR)', type: string }
-              - { name: description, label: 'Description (FR)', type: text }
-              - { name: titreEn, label: 'Titre (EN)', type: string }
-              - { name: descriptionEn, label: 'Description (EN)', type: text }
-          - name: projets
-            label: Projets
-            type: object
-            fields:
-              - { name: titre, label: 'Titre (FR)', type: string }
-              - { name: description, label: 'Description (FR)', type: text }
-              - { name: titreEn, label: 'Titre (EN)', type: string }
-              - { name: descriptionEn, label: 'Description (EN)', type: text }
-          - name: apropos
-            label: À propos
-            type: object
-            fields:
-              - { name: titre, label: 'Titre (FR)', type: string }
-              - { name: description, label: 'Description (FR)', type: text }
-              - { name: titreEn, label: 'Titre (EN)', type: string }
-              - { name: descriptionEn, label: 'Description (EN)', type: text }
-          - name: contact
-            label: Contact
-            type: object
-            fields:
-              - { name: titre, label: 'Titre (FR)', type: string }
-              - { name: description, label: 'Description (FR)', type: text }
-              - { name: titreEn, label: 'Titre (EN)', type: string }
-              - { name: descriptionEn, label: 'Description (EN)', type: text }
-          - name: mentions
-            label: Mentions légales
-            type: object
-            fields:
-              - { name: titre, label: 'Titre (FR)', type: string }
-              - { name: description, label: 'Description (FR)', type: text }
-              - { name: titreEn, label: 'Titre (EN)', type: string }
-              - { name: descriptionEn, label: 'Description (EN)', type: text }
+          - { name: accueilTitre, label: 'Accueil — Titre (FR)', type: string }
+          - { name: accueilDescription, label: 'Accueil — Description (FR)', type: text }
+          - { name: accueilTitreEn, label: 'Accueil — Titre (EN)', type: string }
+          - { name: accueilDescriptionEn, label: 'Accueil — Description (EN)', type: text }
+          - { name: projetsTitre, label: 'Projets — Titre (FR)', type: string }
+          - { name: projetsDescription, label: 'Projets — Description (FR)', type: text }
+          - { name: projetsTitreEn, label: 'Projets — Titre (EN)', type: string }
+          - { name: projetsDescriptionEn, label: 'Projets — Description (EN)', type: text }
+          - { name: aproposTitre, label: 'À propos — Titre (FR)', type: string }
+          - { name: aproposDescription, label: 'À propos — Description (FR)', type: text }
+          - { name: aproposTitreEn, label: 'À propos — Titre (EN)', type: string }
+          - { name: aproposDescriptionEn, label: 'À propos — Description (EN)', type: text }
+          - { name: contactTitre, label: 'Contact — Titre (FR)', type: string }
+          - { name: contactDescription, label: 'Contact — Description (FR)', type: text }
+          - { name: contactTitreEn, label: 'Contact — Titre (EN)', type: string }
+          - { name: contactDescriptionEn, label: 'Contact — Description (EN)', type: text }
+          - { name: mentionsTitre, label: 'Mentions légales — Titre (FR)', type: string }
+          - { name: mentionsDescription, label: 'Mentions légales — Description (FR)', type: text }
+          - { name: mentionsTitreEn, label: 'Mentions légales — Titre (EN)', type: string }
+          - { name: mentionsDescriptionEn, label: 'Mentions légales — Description (EN)', type: text }
