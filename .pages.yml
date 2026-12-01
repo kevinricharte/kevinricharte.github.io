@@ -15,9 +15,11 @@ content:
     filename: '{primary}.md'
     view:
       primary: titre
-      sort: ordre
-      order: asc
       fields: [titre, typologiePrincipale, featured, draft, ordre]
+      sort: [ordre, titre, annee]
+      default:
+        sort: ordre
+        order: asc
     fields:
       - name: titre
         label: Titre du projet
