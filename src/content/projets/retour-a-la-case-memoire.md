@@ -45,7 +45,6 @@ stills:
   - image: /media/RALCM_Grade_01-06-59-16.jpg
   - image: /media/RALCM_Grade_01-07-06-16.jpg
   - image: /media/RALCM_Grade_01-07-10-16.jpg
-  - image: /media/RALCM_Grade_01-07-11-12.jpg
   - image: /media/RALCM_Grade_01-07-14-04.jpg
   - image: /media/RALCM_Grade_01-07-40-05.jpg
   - image: /media/RALCM_Grade_01-07-44-03.jpg
@@ -86,7 +85,6 @@ stills:
   - image: /media/RALCM_Grade_01-22-26-08.jpg
   - image: /media/RALCM_Grade_01-22-40-01.jpg
   - image: /media/RALCM_Grade_01-22-53-11.jpg
-  - image: /media/RALCM_Grade_01-23-12-22.jpg
   - image: /media/RALCM_Grade_01-23-15-01.jpg
   - image: /media/RALCM_Grade_01-24-25-07.jpg
   - image: /media/RALCM_Grade_01-24-47-11.jpg
